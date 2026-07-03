@@ -1,0 +1,21 @@
+# Blender source scenes — большие (запакованные текстуры), не тащим в репо (>100MB)
+*.blend
+*.blend1
+*.blend2
+
+# Сторонний MCP-мост (клонируется отдельно из ahujasid/blender-mcp)
+blender-mcp/
+
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Логи и временное
+*.log
+scratchpad/
+
+# ОС-мусор
+.DS_Store
+Thumbs.db
+desktop.ini
